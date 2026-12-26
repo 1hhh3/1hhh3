@@ -10,6 +10,8 @@
 ![Netty](https://img.shields.io/badge/Netty-146C63?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
 
+**[🌐 落落落的技术博客](https://1hhh3.github.io/csdn-blog/)**
+
 </div>
 
 ## 公开项目
